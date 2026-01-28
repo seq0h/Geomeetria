@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Geomeetria", "Geomeetria\Geomeetria.csproj", "{522E160C-8038-431B-A7DB-F62F2AFFBC0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{522E160C-8038-431B-A7DB-F62F2AFFBC0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{522E160C-8038-431B-A7DB-F62F2AFFBC0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{522E160C-8038-431B-A7DB-F62F2AFFBC0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{522E160C-8038-431B-A7DB-F62F2AFFBC0C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C81B880-663C-4C02-8ED9-9260AB0160F7}
+	EndGlobalSection
+EndGlobal
